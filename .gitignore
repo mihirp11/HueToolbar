@@ -1,0 +1,19 @@
+# SwiftPM build output
+.build/
+.swiftpm/
+Package.resolved
+
+# Generated app icon set (rebuilt from generate_icon.swift); keep the .icns
+icon/AppIcon.iconset/
+
+# Built app bundle, if produced in-tree
+*.app/
+
+# macOS
+.DS_Store
+
+# Xcode (in case the project is opened there)
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+DerivedData/
